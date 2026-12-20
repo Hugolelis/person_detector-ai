@@ -435,9 +435,7 @@ To fix it for the VS Code terminal permanently, add this to the VS Code user set
 
 ## Author
 
-<a href="https://github.com/Hugolelis"><img src="https://github.com/Hugolelis.png?size=96" width="48" height="48" alt="Hugolelis" title="Hugolelis" /></a>
-
-**[Hugolelis](https://github.com/Hugolelis)** · [LinkedIn](https://www.linkedin.com/in/hugo-de-lelis-120922356/) · [Portfolio](https://hugolelis-dev.vercel.app/)
+<a href="https://github.com/Hugolelis"><img src="https://github.com/Hugolelis.png?size=144" width="72" height="72" alt="Hugolelis" title="Hugolelis" /></a>
 
 ---
 
